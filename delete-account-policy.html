@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SubTrack — Delete Account & Data</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      color: #1a1a1a;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6e6e6; background: #0f0f10; }
+      a { color: #9b8cff; }
+      code { background: #1e1e22; }
+    }
+    h1 { font-size: 1.8rem; margin-bottom: .25rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; }
+    .meta { color: #888; font-size: .9rem; margin-bottom: 2rem; }
+    code { background: #f2f2f4; padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+    ul { padding-left: 1.25rem; }
+    li { margin: .5rem 0; }
+    a { color: #5b3df5; }
+    footer { margin-top: 3rem; font-size: .85rem; color: #888; }
+    .step { margin: 1.5rem 0; padding: 1rem; background: #f2f2f4; border-radius: 8px; }
+    @media (prefers-color-scheme: dark) { .step { background: #1e1e22; } }
+  </style>
+</head>
+<body>
+  <h1>Delete Your SubTrack Account & Data</h1>
+  <p class="meta">Last updated: 19 June 2026</p>
+
+  <p>
+    SubTrack stores your subscription data locally on your device and optionally in your own
+    Google Drive. This page explains how to delete your account and associated data.
+  </p>
+
+  <h2>Quick summary</h2>
+  <ul>
+    <li>SubTrack does not have a server-based user account — you use Google Sign-In only.</li>
+    <li>Uninstalling the app deletes all local data from your device.</li>
+    <li>Google Drive backup (if enabled) can be deleted from within the app.</li>
+    <li>Google Sign-In data is managed by Google (see below).</li>
+  </ul>
+
+  <h2>Steps to delete your data</h2>
+
+  <div class="step">
+    <h3>Step 1: Delete local app data</h3>
+    <p><strong>On Android:</strong></p>
+    <ul>
+      <li>Go to <strong>Settings → Apps → SubTrack</strong>.</li>
+      <li>Tap <strong>Storage → Clear storage</strong> (or <strong>Clear cache & data</strong>).</li>
+      <li>Confirm the deletion.</li>
+    </ul>
+    <p><em>This deletes all subscriptions, preferences, and settings stored locally on your device.</em></p>
+  </div>
+
+  <div class="step">
+    <h3>Step 2: Delete Google Drive backup (if you created one)</h3>
+    <p>If you enabled cloud backup:</p>
+    <ul>
+      <li>Open SubTrack.</li>
+      <li>Go to <strong>Account & Backup</strong>.</li>
+      <li>Tap <strong>Clear backup</strong>.</li>
+      <li>Confirm the deletion.</li>
+    </ul>
+    <p><em>This removes the backup file from your Google Drive. The file is deleted permanently and cannot be recovered.</em></p>
+  </div>
+
+  <div class="step">
+    <h3>Step 3: Sign out (optional)</h3>
+    <p>If you signed in with Google:</p>
+    <ul>
+      <li>Open SubTrack.</li>
+      <li>Go to <strong>Account & Backup</strong>.</li>
+      <li>Tap <strong>Sign out</strong>.</li>
+    </ul>
+    <p><em>This removes your Google account credentials from the app but does not delete your Google Account itself.</em></p>
+  </div>
+
+  <div class="step">
+    <h3>Step 4: Uninstall the app</h3>
+    <ul>
+      <li>Long-press the SubTrack app icon on your home screen.</li>
+      <li>Tap <strong>Uninstall</strong>.</li>
+    </ul>
+    <p><em>This removes the app and any remaining local data from your device.</em></p>
+  </div>
+
+  <h2>What data is deleted</h2>
+  <ul>
+    <li>✅ All subscriptions, reminders, and settings (local storage)</li>
+    <li>✅ Google Drive backup file (if you cleared it)</li>
+    <li>✅ Google Sign-In credentials stored on your device</li>
+    <li>❌ Your Google Account (not deleted — managed by Google)</li>
+    <li>❌ Firebase analytics data (retained per Google's policy)</li>
+  </ul>
+
+  <h2>What you manage separately</h2>
+  <p>
+    <strong>Google Account:</strong> To fully remove your Google Account, visit
+    <a href="https://myaccount.google.com/" target="_blank" rel="noopener">myaccount.google.com</a>
+    and follow Google's account deletion process.
+  </p>
+  <p>
+    <strong>Google Drive backup:</strong> If you delete the app without clearing the backup
+    first, the backup file remains in your Google Drive. Delete it manually by signing into
+    <a href="https://drive.google.com/" target="_blank" rel="noopener">Google Drive</a>,
+    finding the SubTrack backup folder, and removing it.
+  </p>
+  <p>
+    <strong>Google Play Purchase History:</strong> Your Pro purchase record stays in Google Play.
+    To remove it, contact Google Play Support at
+    <a href="https://support.google.com/googleplay/" target="_blank" rel="noopener">support.google.com/googleplay</a>.
+  </p>
+
+  <h2>Data retention</h2>
+  <ul>
+    <li><strong>Local data:</strong> Deleted immediately when you clear app storage or uninstall.</li>
+    <li><strong>Google Drive:</strong> Deleted when you clear the backup in-app. Recoverable for 30 days via Google Drive's trash bin.</li>
+    <li><strong>Analytics:</strong> Firebase retains usage data per <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google's retention policy</a>.</li>
+  </ul>
+
+  <h2>Need help?</h2>
+  <p>
+    For questions or issues deleting your data, contact us at
+    <a href="mailto:shrey30000official@gmail.com">shrey30000official@gmail.com</a>.
+  </p>
+
+  <footer>
+    &copy; 2026 SubTrack. All rights reserved.
+  </footer>
+</body>
+</html>
